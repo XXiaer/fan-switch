@@ -1,0 +1,5 @@
+*.log
+curve-backup/
+__pycache__/
+*.pyc
+releases/
